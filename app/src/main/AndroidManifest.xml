@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Android6">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".Ej1Activity" />
+        <activity android:name=".Ej2Activity" />
+        <activity android:name=".Ej3Activity" />
+        <activity android:name=".Ej4Activity" />
+        <activity android:name=".Ej5Activity" />
+        <activity android:name=".Ej6Activity" />
+        <activity android:name=".Ej7Activity" />
+        <activity android:name=".Ej8Activity" />
+        <activity android:name=".Ej9Activity" />
+        <activity android:name=".Ej10Activity" />
+        <activity android:name=".Ej11Activity" />
+        <activity android:name=".Ej12Activity" />
+        <activity android:name=".Ej13Activity" />
+        <activity android:name=".Ej14Activity" />
+        <activity android:name=".Ej15Activity" />
+        <activity android:name=".Ej16Activity" />
+        <activity android:name=".Ej17Activity" />
+        <activity android:name=".Ej18Activity" />
+        <activity android:name=".Ej19Activity" />
+        <activity android:name=".Ej20Activity" />
+        <activity android:name=".Ej21Activity" />
+        <activity android:name=".Ej22Activity" />
+        <activity android:name=".Ej23Activity" />
+        <activity android:name=".Ej24Activity" />
+        <activity android:name=".Ej25Activity" />
+        <activity android:name=".Ej26Activity" />
+        <activity android:name=".Ej27Activity" />
+        <activity android:name=".Ej28Activity" />
+    </application>
+
+</manifest>
